@@ -1,0 +1,19 @@
+<h1>Catálogo de personajes</h1>
+
+<div class="personajes">
+
+  @for (personaje of personajes; track personaje.id) {
+
+    <div class="card">
+
+      <img [src]="personaje.image" [alt]="personaje.name">
+
+      <h2>{{ personaje.name }}</h2>
+
+      <p>Estado: {{ personaje.status }}</p>
+
+    </div>
+
+  }
+
+</div>
